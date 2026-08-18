@@ -14,17 +14,6 @@ charts (bar, pie, line).
 - Visualize results using bar, pie, and line charts
 - Generate actionable insights for improving academic results
 
-## 🗂️ Project Structure
-\`\`\`
-student-performance-analysis/
-├── data/               # raw dataset
-├── notebooks/          # Jupyter notebook with full analysis
-├── src/                # Python scripts (preprocessing, analysis, visualization)
-├── outputs/charts/     # exported chart images
-├── README.md
-├── requirements.txt
-└── .gitignore
-\`\`\`
 
 ## 🛠️ Tech Stack
 - Python 3.x
